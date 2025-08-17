@@ -35,7 +35,7 @@ export default function Profile() {
     link.click()
    }
   return (
-    <div className="bg-white border-gray-400 shadow-lg sm:top-0 sm:mt-0 mt-5 mb-12 sm:max-w-md max-w-[100%] sm:h-[785px]  rounded-md mx-3 sm:mx-10 justify-center items-center sm:flex-col md:fixed">
+    <div className="bg-white border-gray-400 shadow-lg sm:top-0 sm:mt-0 mt-5 mb-12 sm:max-w-md max-w-[100%] sm:h-[785px]  rounded-md mx-5 sm:mx-10 justify-center items-center sm:flex-col md:fixed">
       <div className="flex sm:top-0 mt-1 p-0 m-0 top-30">
       <img src={MyPic} alt="Profile pic" className="w-xl h-[400px]  mb-5 mt-0" />
       </div>

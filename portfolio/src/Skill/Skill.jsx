@@ -39,7 +39,7 @@ export default function Skill() {
     }, [])
   return (
     <div className='skills1 ml-4 flex flex-col gap-5 mb-12 mt-12 w-full justify-between' data-aos='fade-up'>
-      <h1 className="text-3xl text-white font-bold dark:text-green-600">Skills</h1>
+      <h1 className="text-3xl text-black dark:text-white font-bold">Skills</h1>
     
       <div className="flex-col pr-10 flex gap-5">
       <div className="skills text-black dark:text-white flex flex-row justify-between items-center">
